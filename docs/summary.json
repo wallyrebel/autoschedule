@@ -1,9 +1,9 @@
 {
-  "lastUpdated": "2026-12-01T06:23:14.850Z",
+  "lastUpdated": "2026-12-02T06:22:43.585Z",
   "status": "complete",
-  "totalGames": 329,
-  "sourceUpcomingGames": 333,
-  "duplicateSourceRecords": 4,
+  "totalGames": 319,
+  "sourceUpcomingGames": 322,
+  "duplicateSourceRecords": 3,
   "teams": [
     "Ripley Tigers",
     "Pine Grove Panthers",
@@ -12,19 +12,19 @@
     "Blue Mountain Cougars"
   ],
   "gamesByTeam": {
-    "Ripley Tigers": 104,
-    "Pine Grove Panthers": 62,
-    "Falkner Eagles": 58,
-    "Walnut Wildcats": 77,
-    "Blue Mountain Cougars": 28
+    "Ripley Tigers": 101,
+    "Pine Grove Panthers": 61,
+    "Falkner Eagles": 56,
+    "Walnut Wildcats": 75,
+    "Blue Mountain Cougars": 26
   },
   "gamesBySport": {
-    "Girls Basketball": 85,
-    "Boys Basketball": 101,
     "Girls Soccer": 11,
+    "Girls Basketball": 79,
+    "Boys Basketball": 96,
     "Boys Soccer": 12,
     "Boys Baseball": 55,
-    "Girls Softball": 65
+    "Girls Softball": 66
   },
   "sources": [
     {
@@ -85,7 +85,7 @@
       "url": "https://www.maxpreps.com/ms/ripley/ripley-tigers/basketball/schedule/",
       "format": "next-data",
       "contests": 33,
-      "upcoming": 24
+      "upcoming": 22
     },
     {
       "team": "Ripley Tigers",
@@ -105,7 +105,7 @@
       "url": "https://www.maxpreps.com/ms/ripley/ripley-tigers/basketball/girls/schedule/",
       "format": "next-data",
       "contests": 25,
-      "upcoming": 17
+      "upcoming": 15
     },
     {
       "team": "Ripley Tigers",
@@ -184,8 +184,8 @@
       "year": "26-27",
       "url": "https://www.maxpreps.com/ms/ripley/pine-grove-panthers/softball/schedule/",
       "format": "next-data",
-      "contests": 16,
-      "upcoming": 16
+      "contests": 17,
+      "upcoming": 17
     },
     {
       "team": "Pine Grove Panthers",
@@ -195,7 +195,7 @@
       "url": "https://www.maxpreps.com/ms/ripley/pine-grove-panthers/basketball/schedule/",
       "format": "next-data",
       "contests": 25,
-      "upcoming": 19
+      "upcoming": 18
     },
     {
       "team": "Pine Grove Panthers",
@@ -205,7 +205,7 @@
       "url": "https://www.maxpreps.com/ms/ripley/pine-grove-panthers/basketball/girls/schedule/",
       "format": "next-data",
       "contests": 25,
-      "upcoming": 18
+      "upcoming": 17
     },
     {
       "team": "Pine Grove Panthers",
@@ -275,7 +275,7 @@
       "url": "https://www.maxpreps.com/ms/falkner/falkner-eagles/basketball/schedule/",
       "format": "next-data",
       "contests": 29,
-      "upcoming": 19
+      "upcoming": 18
     },
     {
       "team": "Falkner Eagles",
@@ -285,7 +285,7 @@
       "url": "https://www.maxpreps.com/ms/falkner/falkner-eagles/basketball/girls/schedule/",
       "format": "next-data",
       "contests": 27,
-      "upcoming": 18
+      "upcoming": 17
     },
     {
       "team": "Falkner Eagles",
@@ -395,7 +395,7 @@
       "url": "https://www.maxpreps.com/ms/walnut/walnut-wildcats/basketball/schedule/",
       "format": "next-data",
       "contests": 38,
-      "upcoming": 27
+      "upcoming": 26
     },
     {
       "team": "Walnut Wildcats",
@@ -415,7 +415,7 @@
       "url": "https://www.maxpreps.com/ms/walnut/walnut-wildcats/basketball/girls/schedule/",
       "format": "next-data",
       "contests": 32,
-      "upcoming": 20
+      "upcoming": 19
     },
     {
       "team": "Walnut Wildcats",
@@ -535,7 +535,7 @@
       "url": "https://www.maxpreps.com/ms/blue-mountain/blue-mountain-cougars/basketball/schedule/",
       "format": "next-data",
       "contests": 22,
-      "upcoming": 14
+      "upcoming": 13
     },
     {
       "team": "Blue Mountain Cougars",
@@ -545,7 +545,7 @@
       "url": "https://www.maxpreps.com/ms/blue-mountain/blue-mountain-cougars/basketball/girls/schedule/",
       "format": "next-data",
       "contests": 23,
-      "upcoming": 14
+      "upcoming": 13
     },
     {
       "team": "Blue Mountain Cougars",
@@ -558,7 +558,7 @@
       "upcoming": 0
     }
   ],
-  "calendarSha256": "d81781cbfea1699c9edb23be171d2bc195b31e544f59ff76f1560234ac05b78b",
-  "firstGame": "2026-12-01T18:00:00",
+  "calendarSha256": "b11001745d4d8b4449e1e1cfa6ca99388c923f0372d4b52147671cb0f116b0c6",
+  "firstGame": "2026-12-04T17:00:00",
   "lastGame": "2027-04-17T19:00:00"
 }
