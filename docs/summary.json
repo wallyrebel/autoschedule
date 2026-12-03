@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-02T06:22:43.585Z",
+  "lastUpdated": "2026-12-03T06:23:02.611Z",
   "status": "complete",
-  "totalGames": 319,
-  "sourceUpcomingGames": 322,
+  "totalGames": 322,
+  "sourceUpcomingGames": 325,
   "duplicateSourceRecords": 3,
   "teams": [
     "Ripley Tigers",
@@ -14,8 +14,8 @@
   "gamesByTeam": {
     "Ripley Tigers": 101,
     "Pine Grove Panthers": 61,
-    "Falkner Eagles": 56,
-    "Walnut Wildcats": 75,
+    "Falkner Eagles": 57,
+    "Walnut Wildcats": 77,
     "Blue Mountain Cougars": 26
   },
   "gamesBySport": {
@@ -23,8 +23,8 @@
     "Girls Basketball": 79,
     "Boys Basketball": 96,
     "Boys Soccer": 12,
-    "Boys Baseball": 55,
-    "Girls Softball": 66
+    "Boys Baseball": 56,
+    "Girls Softball": 68
   },
   "sources": [
     {
@@ -254,8 +254,8 @@
       "year": "26-27",
       "url": "https://www.maxpreps.com/ms/falkner/falkner-eagles/baseball/schedule/",
       "format": "next-data",
-      "contests": 6,
-      "upcoming": 6
+      "contests": 7,
+      "upcoming": 7
     },
     {
       "team": "Falkner Eagles",
@@ -384,8 +384,8 @@
       "year": "26-27",
       "url": "https://www.maxpreps.com/ms/walnut/walnut-wildcats/softball/schedule/",
       "format": "next-data",
-      "contests": 13,
-      "upcoming": 13
+      "contests": 15,
+      "upcoming": 15
     },
     {
       "team": "Walnut Wildcats",
@@ -558,7 +558,7 @@
       "upcoming": 0
     }
   ],
-  "calendarSha256": "b11001745d4d8b4449e1e1cfa6ca99388c923f0372d4b52147671cb0f116b0c6",
+  "calendarSha256": "d41dfd1631a62aa7e6f8e22a9056869a1dc4f7c00f5f8137d7aa92b469ec60cc",
   "firstGame": "2026-12-04T17:00:00",
   "lastGame": "2027-04-17T19:00:00"
 }
