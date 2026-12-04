@@ -1,8 +1,8 @@
 {
-  "lastUpdated": "2026-12-03T06:23:02.611Z",
+  "lastUpdated": "2026-12-04T06:17:19.407Z",
   "status": "complete",
-  "totalGames": 322,
-  "sourceUpcomingGames": 325,
+  "totalGames": 325,
+  "sourceUpcomingGames": 328,
   "duplicateSourceRecords": 3,
   "teams": [
     "Ripley Tigers",
@@ -13,15 +13,15 @@
   ],
   "gamesByTeam": {
     "Ripley Tigers": 101,
-    "Pine Grove Panthers": 61,
+    "Pine Grove Panthers": 64,
     "Falkner Eagles": 57,
     "Walnut Wildcats": 77,
     "Blue Mountain Cougars": 26
   },
   "gamesBySport": {
     "Girls Soccer": 11,
-    "Girls Basketball": 79,
-    "Boys Basketball": 96,
+    "Girls Basketball": 80,
+    "Boys Basketball": 98,
     "Boys Soccer": 12,
     "Boys Baseball": 56,
     "Girls Softball": 68
@@ -194,8 +194,8 @@
       "year": "26-27",
       "url": "https://www.maxpreps.com/ms/ripley/pine-grove-panthers/basketball/schedule/",
       "format": "next-data",
-      "contests": 25,
-      "upcoming": 18
+      "contests": 27,
+      "upcoming": 20
     },
     {
       "team": "Pine Grove Panthers",
@@ -204,8 +204,8 @@
       "year": "26-27",
       "url": "https://www.maxpreps.com/ms/ripley/pine-grove-panthers/basketball/girls/schedule/",
       "format": "next-data",
-      "contests": 25,
-      "upcoming": 17
+      "contests": 26,
+      "upcoming": 18
     },
     {
       "team": "Pine Grove Panthers",
@@ -558,7 +558,7 @@
       "upcoming": 0
     }
   ],
-  "calendarSha256": "d41dfd1631a62aa7e6f8e22a9056869a1dc4f7c00f5f8137d7aa92b469ec60cc",
+  "calendarSha256": "4d68359f525fe18c1cc4244752616b1e369c725c6cad4add03d0d104317e54d9",
   "firstGame": "2026-12-04T17:00:00",
   "lastGame": "2027-04-17T19:00:00"
 }
